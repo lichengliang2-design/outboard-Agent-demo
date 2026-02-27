@@ -1,0 +1,5 @@
+{
+  "name": "Bank Outbound Agent Demo",
+  "description": "A LangChain-based intelligent bank outbound call system demo with multi-turn dialogue, intent recognition, and strict script control.",
+  "requestFramePermissions": []
+}
